@@ -1,8 +1,6 @@
 # Harry Potter 2
 
 ## LiveSplit game names:
-* Harry Potter and the Philosopher's Stone
-* Harry Potter and the Philosopher's Stone (PC)
 * Harry Potter 2
 * Harry Potter II
 * HP2
