@@ -2,7 +2,7 @@
 
 [Home](https://github.com/Dalet/LiveSplit.UnrealLoads/wiki)
 
-## Supported Games
+## Supported games
 
 [[Deus Ex]]
 
