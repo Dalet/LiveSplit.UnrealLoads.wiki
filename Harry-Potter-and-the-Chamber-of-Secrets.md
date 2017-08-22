@@ -1,5 +1,3 @@
-# Harry Potter and the Chamber of Secrets
-
 ## LiveSplit game names:
 * Harry Potter and the Chamber of Secrets
 * Harry Potter and the Chamber of Secrets (PC)
